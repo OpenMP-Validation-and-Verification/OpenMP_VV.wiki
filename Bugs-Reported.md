@@ -1,4 +1,4 @@
-To see how to report bugs go to [Report bugs](https://bitbucket.org/crpl_cisc/sollve_vv/wiki/Report%20Bugs)
+To see how to report bugs go to [How to Report Bugs](https://github.com/SOLLVE/sollve_vv/wiki/How-to-Report-Bugs)
 # Bugs reported
 
 To create new bug reports, please go to [https://bugs.llvm.org/](https://bugs.llvm.org/).
