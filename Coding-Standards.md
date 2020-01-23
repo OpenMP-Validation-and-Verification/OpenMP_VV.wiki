@@ -1,5 +1,4 @@
-# Coding Standards
-In this section we describe the convention we should follow whenever we are coding the test cases. Please follow these rules for each of the different elements when coding. We heavily borrow from [LLVM coding standards](http://llvm.org/docs/CodingStandards.html) and adapt it to our necessities. **This document is still under construction and it might change according to our necessities should they be different in the future.**
+Here we describe the conventions we should follow for all test cases. Please follow these rules for each of the different elements when coding. We borrow heavily from [LLVM coding standards](http://llvm.org/docs/CodingStandards.html) and adapt it to our necessities. **This document is still under construction and it might change according to our necessities should they be different in the future.**
 
 ## Folder structure
 In the repository we are following the folder structure of LLVM, this way it will be easier to integrate the test with the [llvm main trunk](https://reviews.llvm.org/). Since we plan to test the offloading capabilities of OpenMP 4.5, all our test cases are within */libomptarget/test/offloading*. Inside, there is a folder per OpenMP directive, and within each folder as many tests as necessary, respecting the naming convention.
