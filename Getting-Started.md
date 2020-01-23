@@ -1,7 +1,5 @@
 This site is to have all the instructions that are required for someone that is not familiarized our environment, or the project.
 
-[TOC]
-
 # ORNL Cluster
 We are currently working on summitdev. A development node for the future cluster in ORNL. We also have access to Titan.
 
