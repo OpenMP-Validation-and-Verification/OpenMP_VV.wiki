@@ -1,5 +1,5 @@
 To see a list of reported bugs go to [Bugs Reported](https://github.com/SOLLVE/sollve_vv/wiki/Bugs-Reported)
-# Points of contacts
+# Points of contact
 
 Here is a list of the people or websites for reporting bugs to
 
