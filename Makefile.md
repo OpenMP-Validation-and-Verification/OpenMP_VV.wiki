@@ -1,6 +1,6 @@
 # Makefile
 
-We have created a [Makefile](https://bitbucket.org/crpl_cisc/sollve_vv/src) to compile and run our tests. Here is how it works.
+We have created a [Makefile](https://github.com/SOLLVE/sollve_vv/blob/master/Makefile) to compile and run our tests. Here is how it works.
 
 ## USE
   make CC=ccompiler CXX=cppcompiler [OPTIONS] [RULE]
