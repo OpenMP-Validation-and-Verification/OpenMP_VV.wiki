@@ -1,8 +1,6 @@
 To see how to report bugs go to [How to Report Bugs](https://github.com/SOLLVE/sollve_vv/wiki/How-to-Report-Bugs)
 # Bugs reported
 
-To create new bug reports, please go to [https://bugs.llvm.org/](https://bugs.llvm.org/).
-
 | Bug  | URL | Date | Status |
 | :---------------------------- | :-----------: | :-------------------: | :-------------------: | 
 | Using nowait on target causes runtime error: 'libgomp: GOMP_OFFLOAD_async_run unimplemented' | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93481](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93481) | 2020-01-28 | Uncomfirmed |
