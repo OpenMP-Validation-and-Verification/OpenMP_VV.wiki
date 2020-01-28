@@ -5,6 +5,7 @@ To create new bug reports, please go to [https://bugs.llvm.org/](https://bugs.ll
 
 | Bug  | URL | Date | Status |
 | :---------------------------- | :-----------: | :-------------------: | :-------------------: | 
+| Using nowait on target causes runtime error: 'libgomp: GOMP_OFFLOAD_async_run unimplemented' | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93481](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93481) | 2019-01-28 | Open |
 | Compiling with -fopenmp-targets=nvptx64-nvida-cuda generates fatal error: 'gnu/stubs-32.h' file not found | [https://bugs.llvm.org/show_bug.cgi?id=33043](https://bugs.llvm.org/show_bug.cgi?id=33043)  | 2017-05-15 | Open |
 | OpenMP 4.5: Target construct in methods of class fail to map an array tofrom | [https://bugs.llvm.org/show_bug.cgi?id=34013](https://bugs.llvm.org/show_bug.cgi?id=34013)  | 2017-07-31 | Open - discussing |
 | OpenMP 4.5: Target construct in static method of class fails to map class static variable | [https://bugs.llvm.org/show_bug.cgi?id=34014](https://bugs.llvm.org/show_bug.cgi?id=34014)  | 2017-07-31 | Resolved - Fixed in clang commit [6c06917](https://github.com/llvm-mirror/clang/commit/6c069179ecafe5ff6fa9af37a9143c0e7c17b33f) |
