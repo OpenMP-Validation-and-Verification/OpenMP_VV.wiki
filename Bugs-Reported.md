@@ -4,7 +4,7 @@ To see how to report bugs go to [How to Report Bugs](https://github.com/SOLLVE/s
 | Bug  | URL | Date | Status |
 | :---------------------------- | :-----------: | :-------------------: | :-------------------: | 
 | Incorrect results for target teams distribute parallel for defaultmap on gcc | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93515](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93515) | 2020-01-30 | Open |
-| Incorrect results for target teams distribute reduction with multiply operator gfortran | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93510](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93510) | 2020-01-30 | Submitted |
+| Incorrect results for target teams distribute reduction with multiply operator gfortran | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93510](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93510) | 2020-01-30 | Resolved invalid |
 | Using nowait on target causes runtime error: 'libgomp: GOMP_OFFLOAD_async_run unimplemented' | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93481](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93481) | 2020-01-28 | Submitted |
 | Compiling with -fopenmp-targets=nvptx64-nvida-cuda generates fatal error: 'gnu/stubs-32.h' file not found | [https://bugs.llvm.org/show_bug.cgi?id=33043](https://bugs.llvm.org/show_bug.cgi?id=33043)  | 2017-05-15 | Open |
 | OpenMP 4.5: Target construct in methods of class fail to map an array tofrom | [https://bugs.llvm.org/show_bug.cgi?id=34013](https://bugs.llvm.org/show_bug.cgi?id=34013)  | 2017-07-31 | Open - discussing |
