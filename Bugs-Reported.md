@@ -3,6 +3,7 @@ To see how to report bugs go to [How to Report Bugs](https://github.com/SOLLVE/s
 
 | Bug  | URL | Date | Status |
 | :---------------------------- | :-----------: | :-------------------: | :-------------------: | 
+| Target teams distribute default firstprivate causes failure to map back values from device | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=94290](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93515) | 2020-03-23 | Submitted |
 | Incorrect results for target teams distribute parallel for defaultmap on gcc | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93515](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93515) | 2020-01-30 | Resolved fixed |
 | Incorrect results for target teams distribute reduction with multiply operator gfortran | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93510](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93510) | 2020-01-30 | Resolved invalid |
 | Using nowait on target causes runtime error: 'libgomp: GOMP_OFFLOAD_async_run unimplemented' | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93481](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93481) | 2020-01-28 | Submitted |
