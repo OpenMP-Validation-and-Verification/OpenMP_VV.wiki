@@ -1,6 +1,6 @@
 Welcome to the SOLLVE Validation and Verification (V&V) Suite wiki!
  
-The V&V is part of the SOLLVE initiative through the Department of Energy Exascale Computing Project (ECP). Development of this project is mantained by Oak Ridge National Laboratory, the University of Delaware, and other collaborators from the community. More information regarding OMPVV is available at https://crpl.cis.udel.edu/ompvvsollve/.
+The V&V is part of the SOLLVE initiative through the Department of Energy Exascale Computing Project (ECP). Development of this project is maintained by Oak Ridge National Laboratory in collaboration with the University of Delaware, and accepts contributions from the OpenMP community. More information regarding the V&V is available at https://crpl.cis.udel.edu/ompvvsollve/.
 
 
 # Getting Started
