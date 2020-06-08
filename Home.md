@@ -1,6 +1,7 @@
-Welcome to the sollve_vv wiki!
+Welcome to the SOLLVE Validation and Verification (V&V) Suite wiki!
+ 
+The V&V is part of the SOLLVE initiative through the Department of Energy Exascale Computing Project (ECP). Development of this project is mantained by Oak Ridge National Laboratory, the University of Delaware, and other collaborators from the community. More information regarding OMPVV is available at https://crpl.cis.udel.edu/ompvvsollve/.
 
-This wiki is still in progress. The old Bitbucket wiki, which has more pages but is not maintained, is [here](https://bitbucket.org/crpl_cisc/sollve_vv/wiki/Home).
 
 # Getting Started
 1. [Getting Started](https://github.com/SOLLVE/sollve_vv/wiki/Getting-Started)
