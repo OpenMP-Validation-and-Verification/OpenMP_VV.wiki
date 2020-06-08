@@ -1,1 +1,0 @@
-OMPVV is part of the SOLLVE initiative through the Department of Energy Exascale Computing Project (ECP). Development of this project is mantained by Oak Ridge National Laboratory, the University of Delaware, and other collaborators from the community. More information regarding OMPVV is available at https://crpl.cis.udel.edu/ompvvsollve/.
