@@ -21,7 +21,7 @@ We have created a [Makefile](https://github.com/SOLLVE/sollve_vv/blob/master/Mak
 ### RULES
 
 | Option        | Explanation   |
-| ------------- :|---------------|
+| ------------- |---------------|
 | all | Build and run SOURCES file(s). If none is specified build and run all the OpenMP test files |
 | run | run tests previously built. Filter by using the SOURCE variable list, or all the OpenMP tests that are available within bin/ directory |
 | compile |   Compile the specific SOURCES file(s). If none is specified compile all the OpenMP test files |
