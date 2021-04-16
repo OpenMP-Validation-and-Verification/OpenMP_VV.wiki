@@ -4,7 +4,7 @@ To see how to report bugs go to [How to Report Bugs](https://github.com/SOLLVE/s
 | Bug  | URL | Date | Status |
 | :---------------------------- | :-----------: | :-------------------: | :-------------------: | 
 | [OpenMP 5.0] Undefined reference error with task reduction in target region | [https://bugs.llvm.org/show_bug.cgi?id=49150](https://bugs.llvm.org/show_bug.cgi?id=49150) | 2021-02-11 | Submitted |
-| [OpenMP 5.0] Incorrect results for scan directive | [https://bugs.llvm.org/show_bug.cgi?id=49115](https://bugs.llvm.org/show_bug.cgi?id=49115) | 2021-02-09 | Submitted |
+| [OpenMP 5.0] Incorrect results for scan directive | [https://bugs.llvm.org/show_bug.cgi?id=49115](https://bugs.llvm.org/show_bug.cgi?id=49115) | 2021-02-09 | Resolved fixed |
 | [OpenMP 5.0] Compiler crash when OpenMP atomic sync hints used | [https://bugs.llvm.org/show_bug.cgi?id=48658](https://bugs.llvm.org/show_bug.cgi?id=48658) | 2021-01-04 | Resolved fixed |
 | Target teams distribute default firstprivate causes failure to map back values from device | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=94290](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=94290) | 2020-03-23 | Resolved invalid |
 | Incorrect results for target teams distribute parallel for defaultmap on gcc | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93515](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=93515) | 2020-01-30 | Resolved fixed |
