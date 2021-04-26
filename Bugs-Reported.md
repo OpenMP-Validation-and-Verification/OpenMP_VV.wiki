@@ -27,4 +27,3 @@ To see how to report bugs go to [How to Report Bugs](https://github.com/SOLLVE/s
 | [OMPVV SOLLVE] Defaultmap issues on OpenMP 4.5 | [GCC Bugzilla 86416](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=86416)  | 7/5/2018 | Open |
 | [OMPVV SOLLVE] XLF bug on DOUBLE COMPLEX scalar values | Reported by mail to Carlo Bertolli  | 7/5/2018 | Waiting for response |
 | [OMPVV SOLLVE] map of class member array with no modifier illegal memory access | [https://gcc.gnu.org/bugzilla/show_bug.cgi?id=89377](https://gcc.gnu.org/bugzilla/show_bug.cgi?id=89377)  | 2019-2-16 | Submitted |
-| ? | [?](?)  | ? | ? |
