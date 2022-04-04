@@ -13,9 +13,10 @@ We have created a [Makefile](https://github.com/SOLLVE/sollve_vv/blob/master/Mak
 |  VERBOSE_TESTS=1          | Enables extra information display in the tests |
 |  LOG=1                    | Enables dump of the make process output into logs.txt |
 |  LOG_ALL=1                | Enables dump of the make process output, errors, and binary execution outputs into logs.txt |
-| SYSTEM=sys_name| Includes the definitions for the requires modules and batch schedulers in the different systems. This definitions must be in sys/SYSTEM.def. (Do not include the .def extension) |
+|  SYSTEM=sys_name| Includes the definitions for the requires modules and batch schedulers in the different systems. This definitions must be in sys/SYSTEM.def. (Do not include the .def extension) |
+|  DEVICE_TYPE=dev_name     | Specifies device type being used, either nvidia or amd, to change compiler flags as needed. |
 |  MODULE_LOAD=1            | Before compiling or running, module load is called |
-|   NO_OFFLOADING=1         | Turn off offloading |
+|  NO_OFFLOADING=1         | Turn off offloading |
 |  SOURCES=file.(c,cpp,F90) | Specify the source file(s) that you want to apply the rule to. rule could be compile, run or all. Wildcards can be use to select many|
 
 ### RULES
@@ -38,7 +39,7 @@ We have created a [Makefile](https://github.com/SOLLVE/sollve_vv/blob/master/Mak
 |  make CC=xlc CXX=xlc++ compile          | ==> compile all test cases with XL |
 |  make run                               | ==> run all the cases that exist inside bin/ |
 |  make SOURCES=myTestSource run        | ==> run myTestSource if it was previously compiled |
-| make CC=gcc SYSTEM=summit SOURCES=tests/offloading_success.c VERBOSE=1 VERBOSE_TESTS=1 ADD_BATCH_SCHED=1 MODULE_LOAD=1 all | ==> includes the `sys/summit.def` file which contains the modules and batch scheduler. Compiles and run `tests/offloading_success.c`. Verbose make output and verbose tests. Adds modules and batck scheduler|
+| make CC=gcc SYSTEM=summit DEVICE_TYPE=nvidia SOURCES=tests/offloading_success.c VERBOSE=1 VERBOSE_TESTS=1 ADD_BATCH_SCHED=1 MODULE_LOAD=1 all | ==> includes the `sys/summit.def` file which contains the modules and batch scheduler. Runs with offloading using Nvidia GPU. Compiles and run `tests/offloading_success.c`. Verbose make output and verbose tests. Adds modules and batck scheduler|
 
 ## Running it all
 This is an example on how to run all the tests with all the compilers at once. This example is for summitdev, and you will need to change the values of the Ccomp, CPPcomp arrays (they must match), as well as the value of SYSTEM= to match the one under `sys/SYSTEM.def`
