@@ -3,7 +3,7 @@
 We have created a [Makefile](https://github.com/SOLLVE/sollve_vv/blob/master/Makefile) to compile and run our tests. Here is how it works.
 
 ## USE
-  make CC=ccompiler CXX=cppcompiler [OPTIONS] [RULE]
+  make CC=ccompiler CXX=cppcompiler FC=fortrancompiler [OPTIONS] [RULE]
 
 ### OPTIONS
 
@@ -33,7 +33,7 @@ We have created a [Makefile](https://github.com/SOLLVE/sollve_vv/blob/master/Mak
 
 | Command | What it does |
 | ------------- |---------------|
-|  make CC=gcc CXX=g++ all                | ==> compile and run all test cases with GCC |
+|  make CC=gcc CXX=g++ FC=gfortran all    | ==> compile and run all test cases with GCC |
 |  make CC=gcc SOURCES=a.c all            | ==> compile and run a.c with gcc |
 |  make CXX=g++ SOURCES=tests/target/* all| ==> compile and run all tests/target/* tests with def compilers|
 |  make CC=xlc CXX=xlc++ compile          | ==> compile all test cases with XL |
