@@ -5,6 +5,8 @@ We have created a [Makefile](https://github.com/SOLLVE/sollve_vv/blob/master/Mak
 ## USE
   make CC=ccompiler CXX=cppcompiler FC=fortrancompiler [OPTIONS] [RULE]
 
+If no CC and CXX compilers are specified, gcc will be used by default, as this compiler is widely available in most of the systems. However, this assumes that gcc has openMP and offloading support.
+
 ### OPTIONS
 
 | Option        | Explanation   |
@@ -14,12 +16,14 @@ We have created a [Makefile](https://github.com/SOLLVE/sollve_vv/blob/master/Mak
 |  LOG=1                    | Enables dump of the make process output into logs.txt |
 |  LOG_ALL=1                | Enables dump of the make process output, errors, and binary execution outputs into logs.txt |
 |  SYSTEM=sys_name| Includes the definitions for the requires modules and batch schedulers in the different systems. This definitions must be in sys/SYSTEM.def. (Do not include the .def extension) |
-|  DEVICE_TYPE=dev_name     | Specifies device type being used, either nvidia or amd, to change compiler flags as needed. |
+|  DEVICE_TYPE=dev_name     | Specifies device type being used, either nvidia or amd, to change compiler flags as needed |
 |  MODULE_LOAD=1            | Before compiling or running, module load is called |
 |  NO_OFFLOADING=1         | Turn off offloading |
 |  SOURCES=file.(c,cpp,F90) | Specify the source file(s) that you want to apply the rule to. rule could be compile, run or all. Wildcards can be use to select many|
 
-### RULES
+### MAKE RULES
+
+The different make rules allows to select what operation you want to perform. Run, compile the code, or compile results in different formats. 
 
 | Option        | Explanation   |
 | ------------- |---------------|
@@ -36,7 +40,7 @@ We have created a [Makefile](https://github.com/SOLLVE/sollve_vv/blob/master/Mak
 |  make CC=gcc CXX=g++ FC=gfortran all    | ==> compile and run all test cases with GCC |
 |  make CC=gcc SOURCES=a.c all            | ==> compile and run a.c with gcc |
 |  make CXX=g++ SOURCES=tests/target/* all| ==> compile and run all tests/target/* tests with def compilers|
-|  make CC=xlc CXX=xlc++ compile          | ==> compile all test cases with XL |
+|  make CC=xlc CXX=xlc++ FC=xlf compile   | ==> compile all test cases with XL |
 |  make run                               | ==> run all the cases that exist inside bin/ |
 |  make SOURCES=myTestSource run        | ==> run myTestSource if it was previously compiled |
 | make CC=gcc SYSTEM=summit DEVICE_TYPE=nvidia SOURCES=tests/offloading_success.c VERBOSE=1 VERBOSE_TESTS=1 ADD_BATCH_SCHED=1 MODULE_LOAD=1 all | ==> includes the `sys/summit.def` file which contains the modules and batch scheduler. Runs with offloading using Nvidia GPU. Compiles and run `tests/offloading_success.c`. Verbose make output and verbose tests. Adds modules and batck scheduler|
@@ -76,6 +80,11 @@ module swap cray-mpich cray-mpich/7.7.0
        ADD_BATCH_SCHED=1 VERBOSE_TESTS=1 all;\
 ```
 
-## Depreciated variables
+## Notes and unspported features
 
-Previous versions of the Makefile supported SOURCES_C, SOURCES_CPP, SOURCES_F, and TESTS_TO_RUN.  All these options have been combined into just SOURCES.
+* If your environmental modules do not support automatic switch of modules (e.g. module load gcc will not work if other compiler module is loaded), the MODULE_LOAD feature will not work.
+* SOURCES_C, SOURCSE_CPP, and SOURCES_F where once used instead of SOURCE. This is now depreciated 
+* TESTS_TO_RUN was once used instead of SOURCES. This is now depreciated. 
+* Multiple CC flags at once.
+* LOG_ALL does not imply LOG option
+* NO_OFFLOADING might result in unexpected tests results, as not all the tests work well if executed on the hosts (e.g. `target if` tests requires the device to be availabe)
