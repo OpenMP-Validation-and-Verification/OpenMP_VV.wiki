@@ -1,6 +1,9 @@
 # Welcome
 Welcome to the new OpenMP Validation and Verification project.
-This was initially a sub-project of the ECP SOLLVE project which concluded in 2023. Currently this effort is funded by the Sustainability For node level Programming Systems and Tools (S4PST) Project.
+
+This was initially sollve_vv, a sub-project of the ECP SOLLVE project which concluded in 2023. 
+Currently this effort is funded by the Sustainability For node level Programming Systems and Tools (S4PST) Project.
+
 This is an active collaboration between Oak Ridge National Laboratory and the Computational Research and Programming Lab (led by Prof. Sunita Chandrasekaran) at University of Delaware.
 
 For more information contact Sunita Chandrasekaran ([schandra@udel.edu](mailto:schandra@udel.edu)) or Swaroop Pophale ([pophaless@ornl.gov](mailto:pophaless@ornl.gov)).
